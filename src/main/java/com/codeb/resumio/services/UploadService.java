@@ -13,5 +13,7 @@ public interface UploadService {
     UploadStatus getStatus(String uploadId);
 
     void completeUpload(String uploadId, String fileHash);
-    
+
+    String getDownloadUrl(String uploadId);
+
 }

@@ -56,6 +56,11 @@ public class UploadController {
         uploadService.completeUpload(uploadId, fileHash);
         return ResponseEntity.ok("Upload Completed");
     }
+
+    @GetMapping("/download/{uploadId}")
+    public ResponseEntity<String> downloadUrl(@PathVariable String uploadId) {
+        return ResponseEntity.ok(uploadService.getDownloadUrl(uploadId));
+    }
     
     
     
