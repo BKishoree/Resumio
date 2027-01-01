@@ -45,7 +45,7 @@
    R2_ENDPOINT=https://<ACCOUNT_ID>.r2.cloudflarestorage.com
    R2_ACCESS_KEY=<your-r2-access-key>
    R2_SECRET_KEY=<your-r2-secret-key>
-   R2_BUCKET=resumio-uploads
+   R2_BUCKET=filer-uploads
    ```
 2. Start Redis, Spring Boot, and Angular + Nginx:
    ```bash

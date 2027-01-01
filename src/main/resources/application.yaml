@@ -8,4 +8,4 @@ r2:
   endpoint: ${R2_ENDPOINT:}
   access-key: ${R2_ACCESS_KEY:}
   secret-key: ${R2_SECRET_KEY:}
-  bucket: ${R2_BUCKET:resumio-uploads}
+  bucket: ${R2_BUCKET:filer-uploads}
