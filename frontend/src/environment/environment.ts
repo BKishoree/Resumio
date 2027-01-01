@@ -1,1 +1,1 @@
-export const environment = {apiBaseUrl: 'https://filer-bk-api.onrender.com'}
+export const environment = {apiBaseUrl: 'https://resumio-bk-api.onrender.com'}
