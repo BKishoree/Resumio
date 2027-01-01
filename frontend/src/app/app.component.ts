@@ -18,7 +18,7 @@ export class AppComponent {
   private readonly destroyRef = inject(DestroyRef);
   private uploadSubscription: Subscription | null = null;
 
-  readonly title = 'Resumio Upload';
+  readonly title = 'Filer Upload';
   readonly subtitle =
     'Upload a file once and let the app handle chunking, transfer and completion while keeping the user informed';
   readonly defaultChunkSize = 5 * 1024 * 1024;

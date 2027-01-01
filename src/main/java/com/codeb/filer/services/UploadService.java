@@ -1,8 +1,8 @@
-package com.codeb.resumio.services;
+package com.codeb.filer.services;
 
-import com.codeb.resumio.models.InitRequest;
-import com.codeb.resumio.models.UploadSession;
-import com.codeb.resumio.models.UploadStatus;
+import com.codeb.filer.models.InitRequest;
+import com.codeb.filer.models.UploadSession;
+import com.codeb.filer.models.UploadStatus;
 
 public interface UploadService {
 

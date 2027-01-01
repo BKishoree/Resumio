@@ -1,4 +1,4 @@
-package com.codeb.resumio.config;
+package com.codeb.filer.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;

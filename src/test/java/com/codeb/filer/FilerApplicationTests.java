@@ -1,10 +1,10 @@
-package com.codeb.resumio;
+package com.codeb.filer;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ResumioApplicationTests {
+class FilerApplicationTests {
 
 	@Test
 	void contextLoads() {

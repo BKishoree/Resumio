@@ -1,4 +1,4 @@
-package com.codeb.resumio.controller;
+package com.codeb.filer.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -11,10 +11,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.codeb.resumio.models.InitRequest;
-import com.codeb.resumio.models.UploadSession;
-import com.codeb.resumio.models.UploadStatus;
-import com.codeb.resumio.services.UploadService;
+import com.codeb.filer.models.InitRequest;
+import com.codeb.filer.models.UploadSession;
+import com.codeb.filer.models.UploadStatus;
+import com.codeb.filer.services.UploadService;
 
 import lombok.RequiredArgsConstructor;
 

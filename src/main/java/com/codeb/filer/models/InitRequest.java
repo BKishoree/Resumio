@@ -1,4 +1,4 @@
-package com.codeb.resumio.models;
+package com.codeb.filer.models;
 
 import lombok.Data;
 

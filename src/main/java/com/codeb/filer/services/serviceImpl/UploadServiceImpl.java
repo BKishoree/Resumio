@@ -1,4 +1,4 @@
-package com.codeb.resumio.services.serviceImpl;
+package com.codeb.filer.services.serviceImpl;
 
 import java.io.IOException;
 import java.io.OutputStream;
@@ -18,12 +18,12 @@ import java.util.stream.Collectors;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Service;
 
-import com.codeb.resumio.config.R2ConfiguarionProperties;
-import com.codeb.resumio.models.InitRequest;
-import com.codeb.resumio.models.UploadSession;
-import com.codeb.resumio.models.UploadStatus;
-import com.codeb.resumio.services.UploadService;
-import com.codeb.resumio.utils.HashUtil;
+import com.codeb.filer.config.R2ConfiguarionProperties;
+import com.codeb.filer.models.InitRequest;
+import com.codeb.filer.models.UploadSession;
+import com.codeb.filer.models.UploadStatus;
+import com.codeb.filer.services.UploadService;
+import com.codeb.filer.utils.HashUtil;
 
 import lombok.RequiredArgsConstructor;
 import software.amazon.awssdk.services.s3.S3Client;
